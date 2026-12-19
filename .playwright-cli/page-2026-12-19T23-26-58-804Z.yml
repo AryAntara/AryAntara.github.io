@@ -1,0 +1,35 @@
+- generic [ref=e5]:
+  - complementary [ref=e6]:
+    - img "Ary Antara" [ref=e8]
+    - paragraph [ref=e9]: I’m a PHP developer with 3+ years of experience building web applications. Lately, I’ve been exploring system design, backend architecture, and the small decisions that make software easier to maintain.
+    - generic [ref=e10]:
+      - link [ref=e11] [cursor=pointer]:
+        - /url: https://www.facebook.com/aryantara
+        - paragraph [ref=e14]: Facebook
+      - link [ref=e15] [cursor=pointer]:
+        - /url: https://www.instagram.com/aryantara
+        - paragraph [ref=e18]: Instagram
+      - link [ref=e19] [cursor=pointer]:
+        - /url: https://www.linkedin.com/in/aryantara
+        - paragraph [ref=e22]: LinkedIn
+      - link [ref=e23] [cursor=pointer]:
+        - /url: https://x.com/aryantara
+        - paragraph [ref=e26]: X
+  - main [ref=e27]:
+    - navigation "Sections" [ref=e28]:
+      - link "project" [ref=e29] [cursor=pointer]:
+        - /url: ../
+      - link "notes" [ref=e30] [cursor=pointer]:
+        - /url: ../notes
+    - generic [ref=e31]:
+      - heading "Notes" [level=1] [ref=e32]
+      - generic [ref=e33]: "2"
+    - generic [ref=e34]:
+      - button [ref=e35]:
+        - heading "Resource identification & state representation" [level=2] [ref=e37]
+        - paragraph [ref=e42]: A URI names a thing; a response is only a snapshot of its state. Keeping those two ideas separate settles most API arguments.
+        - paragraph [ref=e43]: 19 Dec 2026 · 5 min read
+      - button [ref=e44]:
+        - heading "Idempotent keys, without the ceremony" [level=2] [ref=e46]
+        - paragraph [ref=e51]: Retries are unavoidable. A client-generated key plus an atomic insert is the whole trick to making writes happen once.
+        - paragraph [ref=e52]: 19 Dec 2026 · 4 min read

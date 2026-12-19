@@ -1,0 +1,2 @@
+[  195631ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:5173/src/lib/Components/ProfilePicture.svelte?t=1797722234752:0
+[  195631ms] [ERROR] [vite] Failed to reload /src/lib/Components/ProfilePicture.svelte. This could be due to syntax errors or importing non-existent modules. (see errors above) @ http://localhost:5173/@vite/client:1010

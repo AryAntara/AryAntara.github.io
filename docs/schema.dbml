@@ -1,0 +1,3 @@
+Table tabel_1 {
+  id int [pk, increment]
+}

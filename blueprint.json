@@ -1,0 +1,8 @@
+{
+	"id": "me-in-personal",
+	"name": "me-in-personal",
+	"description": "Ini adalah website personal saya, dengan thema yg saya suka",
+	"dbmlFile": "schema.dbml",
+	"createdAt": 1797641237324,
+	"updatedAt": 1797722843855
+}
