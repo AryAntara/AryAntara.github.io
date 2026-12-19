@@ -1,6 +1,6 @@
 <script lang="ts">
 	import './layout.css';
-	import favicon from '#lib/assets/favicon.svg';
+	import favicon from '#lib/assets/favicon.png';
 	import type { LayoutProps } from './$types';
 	import Contact from '#lib/Components/Contact.svelte';
 	import ProfilePicture from '#lib/Components/ProfilePicture.svelte';
@@ -10,8 +10,9 @@
 </script>
 
 <svelte:head>
-	<link rel="icon" href={favicon} />
-	<title>Ary Antara — Personal</title>
+	<link rel="icon" type="image/png" href={favicon} />
+	<link rel="apple-touch-icon" href={favicon} />
+	<title>Ary Antara Space</title>
 	<meta
 		name="description"
 		content="PHP developer with 3+ years of experience, exploring system design and backend architecture."

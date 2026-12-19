@@ -48,7 +48,6 @@
 </script>
 
 <svelte:head>
-	<title>Notes — Ary Antara</title>
 	<meta name="description" content="Short notes on backend engineering and system design." />
 </svelte:head>
 

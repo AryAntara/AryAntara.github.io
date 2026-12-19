@@ -1,5 +1,8 @@
 # sv
 
+The visual language of this site is documented in [DESIGN.md](./DESIGN.md) — read it first
+when reproducing or extending the UI.
+
 Everything you need to build a Svelte project, powered by [`sv`](https://github.com/sveltejs/cli).
 
 ## Creating a project
