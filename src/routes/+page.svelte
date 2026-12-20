@@ -33,6 +33,13 @@
 			kind: 'Project management',
 			description:
 				'A project management workspace for small teams — projects, tasks, and deadlines without the clutter.'
+		},
+		{
+			name: 'Desa Adat Denkayu',
+			kind: 'Village information system',
+			description:
+				'A village information system for Desa Adat Denkayu — public information, announcements, and administrative services in one place.',
+			href: 'https://desaadatdenkayu.id/'
 		}
 	];
 </script>

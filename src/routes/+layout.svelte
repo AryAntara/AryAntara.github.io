@@ -24,7 +24,8 @@
 		<div class="grid gap-6 md:grid-cols-[minmax(0,300px)_minmax(0,1fr)] md:gap-8">
 			<aside class="h-fit border border-line bg-panel p-6 md:sticky md:top-14">
 				<ProfilePicture />
-				<p class="mt-6 text-sm leading-relaxed text-muted">
+				<h2 class="mt-6 text-lg font-medium tracking-tight">I Komang Ary Antara</h2>
+				<p class="mt-2 text-sm leading-relaxed text-muted">
 					I’m a PHP developer with 3+ years of experience building web applications. Lately, I’ve
 					been exploring system design, backend architecture, and the small decisions that make
 					software easier to maintain.
