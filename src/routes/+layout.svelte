@@ -19,7 +19,9 @@
 	/>
 </svelte:head>
 
-<div class="min-h-dvh">
+<div aria-hidden="true" class="ambient"></div>
+
+<div class="relative z-10 min-h-dvh">
 	<div class="mx-auto w-full max-w-5xl px-5 py-8 md:px-8 md:py-14">
 		<div class="grid gap-6 md:grid-cols-[minmax(0,300px)_minmax(0,1fr)] md:gap-8">
 			<aside class="beam relative h-fit border border-line bg-panel p-6 md:sticky md:top-14">

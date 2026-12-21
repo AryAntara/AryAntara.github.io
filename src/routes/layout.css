@@ -84,3 +84,47 @@ body {
 		display: none;
 	}
 }
+
+/* Soft white light drifting up and down behind the content. */
+.ambient {
+	position: fixed;
+	inset: 0;
+	z-index: 0;
+	pointer-events: none;
+	overflow: hidden;
+}
+
+.ambient::before {
+	content: '';
+	position: absolute;
+	left: 50%;
+	top: 0;
+	width: min(150vw, 1300px);
+	aspect-ratio: 1;
+	translate: -50% 0;
+	background: radial-gradient(
+		circle at center,
+		rgba(244, 244, 242, 0.16) 0%,
+		rgba(244, 244, 242, 0.06) 30%,
+		transparent 62%
+	);
+	animation: ambient-rise 6s ease-in-out infinite alternate;
+}
+
+@keyframes ambient-rise {
+	from {
+		transform: translateY(-15%);
+		opacity: 0.5;
+	}
+
+	to {
+		transform: translateY(15%);
+		opacity: 1;
+	}
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.ambient::before {
+		animation: none;
+	}
+}
