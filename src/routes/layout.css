@@ -98,28 +98,38 @@ body {
 	content: '';
 	position: absolute;
 	left: 50%;
-	top: 0;
+	top: 18%;
 	width: min(150vw, 1300px);
 	aspect-ratio: 1;
 	translate: -50% 0;
 	background: radial-gradient(
 		circle at center,
-		rgba(244, 244, 242, 0.16) 0%,
-		rgba(244, 244, 242, 0.06) 30%,
+		rgba(244, 244, 242, 0.24) 0%,
+		rgba(244, 244, 242, 0.08) 30%,
 		transparent 62%
 	);
-	animation: ambient-rise 6s ease-in-out infinite alternate;
+	opacity: 0;
+	animation: ambient-pulse 7s ease-in-out infinite;
 }
 
-@keyframes ambient-rise {
-	from {
-		transform: translateY(-15%);
-		opacity: 0.5;
+@keyframes ambient-pulse {
+	0% {
+		opacity: 0;
+		transform: translateY(-12%) scale(0.96);
 	}
 
-	to {
-		transform: translateY(15%);
+	5% {
 		opacity: 1;
+	}
+
+	30% {
+		opacity: 1;
+	}
+
+	42%,
+	100% {
+		opacity: 0;
+		transform: translateY(12%) scale(1.02);
 	}
 }
 

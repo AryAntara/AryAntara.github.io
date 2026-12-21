@@ -360,15 +360,16 @@ duration, delay step, and the conic segment stop positions.
 
 ### Ambient background light
 
-A soft white radial light drifts up and down behind the content, on a 6s
-ease-in-out alternating loop. It is decoration, not content:
+A soft white radial light behaves like a lamp: it fades on, holds, then goes dark,
+repeating every 7 seconds.
 
 - Fixed layer `.ambient` (`inset: 0`, `z-index: 0`, `pointer-events: none`), with the
   page wrapper raised to `relative z-10` so the light never covers text.
-- `.ambient::before` is a 1300px circle, `radial-gradient` from
-  `rgba(244,244,242,0.16)` → `0.06` at 30% → transparent at 62%.
-- Animation moves `translateY(-15%) → 15%` and opacity `0.5 → 1`.
-- Disabled under `prefers-reduced-motion: reduce`.
+- `.ambient::before` is a 1300px circle starting at `top: 18%`, `radial-gradient` from
+  `rgba(244,244,242,0.24)` → `0.08` at 30% → transparent at 62%.
+- `ambient-pulse`: opacity `0 → 1` by 5%, holds until 30%, fades to `0` at 42% and stays
+  dark; transform drifts `translateY(-12%) → 12%` with a slight scale.
+- Base `opacity: 0`, so it is invisible under `prefers-reduced-motion: reduce`.
 
 Keep the peak alpha low (≈0.16). Brighter stops turn the black canvas gray.
 
