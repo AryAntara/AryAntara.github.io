@@ -8,22 +8,22 @@
 		{
 			label: 'Facebook',
 			icon: Facebook,
-			href: 'https://www.facebook.com/aryantara'
+			href: 'https://www.facebook.com/komang11111'
 		},
 		{
 			label: 'Instagram',
 			icon: Instagram,
-			href: 'https://www.instagram.com/aryantara'
+			href: 'https://www.instagram.com/ary_antara.rs'
 		},
 		{
 			label: 'LinkedIn',
 			icon: Linkedin,
-			href: 'https://www.linkedin.com/in/aryantara'
+			href: 'https://www.linkedin.com/in/komangary'
 		},
 		{
 			label: 'X',
 			icon: XTwitter,
-			href: 'https://x.com/aryantara'
+			href: 'https://x.com/Arzix6'
 		}
 	];
 </script>

@@ -152,7 +152,8 @@ Square-cornered portrait, aspect `3/4`, fills sidebar width, 1px border.
 ### 5.2 Tabs
 
 Rectangular text tabs. Inactive: hairline + muted. Active: solid paper with ink text.
-Labels are lowercase in the data, rendered `capitalize`.
+Labels are lowercase in the data, rendered `capitalize`. Each tab pairs a 14px Lucide
+icon (`FolderKanban` for project, `NotebookPen` for notes) with the label, 2px stroke.
 
 ```svelte
 <nav class="mb-6 flex gap-2 overflow-x-auto pb-1" aria-label="Sections">
@@ -161,10 +162,11 @@ Labels are lowercase in the data, rendered `capitalize`.
 		<a
 			href={item.href}
 			aria-current={active ? 'page' : undefined}
-			class="border px-4 py-2 text-sm capitalize transition-colors {active
+			class="flex items-center gap-2 border px-4 py-2 text-sm capitalize transition-colors {active
 				? 'border-paper bg-paper text-ink'
 				: 'border-line text-muted hover:border-paper/30 hover:text-paper'}"
 		>
+			<Icon size={14} strokeWidth={2} aria-hidden="true" />
 			{item.label}
 		</a>
 	{/each}
@@ -340,6 +342,21 @@ Lists use default markers, `space-y-1.5`, `pl-5`; ordered lists `list-decimal`.
 | Active tab   | `border-paper bg-paper text-ink` (the single white element) |
 | Focus        | rely on native outlines; do not remove without replacement  |
 | Transitions  | `transition-colors`, default duration                       |
+
+### Animated border beam
+
+Every project card has a 1px white segment orbiting its border forever. Cards are
+phase-shifted so the four highlights never line up.
+
+- `@property --beam-angle` + a `conic-gradient` with a narrow paper segment (300°→340°).
+- Two `::before` mask layers (`content-box` + full box, composite `exclude`, plus the
+  `-webkit-mask-composite: xor` fallback) so only the 1px ring is painted.
+- `animation: beam-spin 5000ms linear infinite`; Svelte offsets each card with
+  `style="--beam-delay: {index * -1250}ms"` so the phases are evenly spread.
+- Hidden under `prefers-reduced-motion: reduce`.
+
+Keep it a hard 1px line: no glow, blur, or shadow along with it. Tunables: rotation
+duration, delay step, and the conic segment stop positions.
 
 ---
 

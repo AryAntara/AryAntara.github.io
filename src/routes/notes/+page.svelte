@@ -3,6 +3,7 @@
 	import type { Component } from 'svelte';
 	import IdempotentKeys from '#lib/Components/Notes/IdempotentKeys.svelte';
 	import ResourceIdentification from '#lib/Components/Notes/ResourceIdentification.svelte';
+	import SseNativePhp from '#lib/Components/Notes/SseNativePhp.svelte';
 
 	type Note = {
 		slug: string;
@@ -14,6 +15,15 @@
 	};
 
 	const notes: Note[] = [
+		{
+			slug: 'sse-native-php',
+			title: 'SSE is broken on native PHP',
+			excerpt:
+				'One long-lived request per user is not a streaming primitive — it is a worker held hostage. What breaks, and when it is still fine.',
+			date: '21 Dec 2026',
+			readTime: '6 min read',
+			component: SseNativePhp
+		},
 		{
 			slug: 'resource-identification',
 			title: 'Resource identification & state representation',

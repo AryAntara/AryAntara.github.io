@@ -50,8 +50,11 @@
 </div>
 
 <div class="grid grid-cols-1 gap-3 lg:grid-cols-2">
-	{#each projects as project (project.name)}
-		<article class="group flex flex-col border border-line bg-panel p-6">
+	{#each projects as project, index (project.name)}
+		<article
+			class="group beam relative flex flex-col border border-line bg-panel p-6 transition-colors"
+			style="--beam-delay: {index * -1250}ms"
+		>
 			<div class="flex items-start justify-between gap-4">
 				<div class="flex min-w-0 items-center gap-3">
 					{#if project.logo}
